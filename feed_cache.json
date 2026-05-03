@@ -1,0 +1,123 @@
+{
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/": {
+        "fingerprint": "cada43e849d730490df16d520e31a826",
+        "raw_data": {
+            "h1_title": "АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3",
+            "brand": "BMW",
+            "price_raw": "71999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_633.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_634.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_635.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_636.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "3",
+                "Кузов": "E46",
+                "Двигатель": "M54B30 306S3",
+                "Год": "2000",
+                "Номер по производителю": "24001423932",
+                "Производитель": "BMW",
+                "Кросс-номера": "1423932, 24001423933",
+                "Пробег": "134952 км"
+            },
+            "available": true,
+            "category_name": "АКПП 5HP19",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 5HP19 для BMW 3 E46 с пробегом 134952 км",
+            "sales_notes": "Пробег 134952 км, аукционный лист, доставка по РФ",
+            "custom_labels": [
+                "Контрактный",
+                "BMW",
+                "АКПП 5HP19",
+                "Б/У"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3",
+                    "description": "Контрактная АКПП 5HP19 для BMW 3 E46 с пробегом 134952 км. Оригинальный номер 24001423932. В наличии в Москве."
+                },
+                {
+                    "title": "АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3",
+                    "description": "АКПП 5HP19 от BMW 3 2000 года. Пробег 134952 км. Есть аукционный лист. Доставка по РФ."
+                },
+                {
+                    "title": "АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3",
+                    "description": "Контрактная АКПП 5HP19 для BMW 3 E46. Двигатель M54B30. Номер 24001423932. Гарантия."
+                },
+                {
+                    "title": "АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3",
+                    "description": "АКПП 5HP19 с пробегом 134952 км. Подходит на BMW 3 E46. В наличии. Звоните."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Кузов]} {specs[Год]} с пробегом {specs[Пробег]}"
+        },
+        "last_seen": "2026-05-04T00:54:12.180996"
+    },
+    "https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/": {
+        "fingerprint": "da25bd3e560dc53eef8adfd5e932293a",
+        "raw_data": {
+            "h1_title": "АКПП 5HP19 BMW 5 2001 E39 Touring M54B30",
+            "brand": "BMW",
+            "price_raw": "71999",
+            "oldprice_raw": "",
+            "currency": "RUB",
+            "images": [
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_605.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_606.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_607.jpg",
+                "https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_608.jpg"
+            ],
+            "specs": {
+                "Марка": "BMW",
+                "Модель": "5",
+                "Кузов": "E39 Touring",
+                "Двигатель": "M54B30 306S3",
+                "Год": "2001",
+                "Номер по производителю": "24001423932",
+                "Кросс-номера": "24001423933, 1423932",
+                "Пробег": "147608 км"
+            },
+            "available": true,
+            "category_name": "АКПП 5HP19",
+            "category_usp": "",
+            "description_usp": "Контрактная АКПП 5HP19 для BMW 5 E39 Touring с двигателем M54B30. Пробег 147608 км",
+            "sales_notes": "Оригинальный пробег 147608 км, аукционный лист, гарантия",
+            "custom_labels": [
+                "Контрактный",
+                "BMW",
+                "АКПП 5HP19",
+                "Б/У"
+            ],
+            "variations": [
+                {
+                    "title": "АКПП 5HP19 BMW 5 2001 E39 Touring M54B30",
+                    "description": "Контрактная АКПП 5HP19 для BMW 5 серии E39 Touring 2001 года с двигателем M54B30. Оригинальный пробег 147608 км, аукционный лист из Японии. Номер 24001423932."
+                },
+                {
+                    "title": "АКПП 5HP19 BMW 5 2001 E39 Touring M54B30",
+                    "description": "Б/у АКПП 5HP19 от BMW 5 E39 Touring 2001 г.в. Двигатель M54B30. Пробег 147608 км. В наличии в Москве. Гарантия."
+                },
+                {
+                    "title": "АКПП 5HP19 BMW 5 2001 E39 Touring M54B30",
+                    "description": "Контрактная коробка передач 5HP19 для BMW 5 E39 Touring. Модель M54B30. Пробег 147608 км. Есть аукционный лист."
+                },
+                {
+                    "title": "АКПП 5HP19 BMW 5 2001 E39 Touring M54B30",
+                    "description": "АКПП 5HP19 с BMW 5 серии E39 Touring 2001 года. Двигатель M54B30. Оригинальный пробег 147608 км. Доставка по РФ."
+                }
+            ],
+            "ai_templates": {},
+            "selectors": {},
+            "semantic_pattern": "Контрактная {category_name} для {brand} {specs[Модель]} {specs[Кузов]} {specs[Год]} с двигателем {specs[Двигатель]}. Пробег {specs[Пробег]}."
+        },
+        "last_seen": "2026-05-04T00:54:32.717920"
+    }
+}

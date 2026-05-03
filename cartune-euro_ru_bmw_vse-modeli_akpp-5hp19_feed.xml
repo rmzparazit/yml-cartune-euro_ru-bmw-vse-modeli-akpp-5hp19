@@ -1,0 +1,296 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-04 00:54">
+  <shop>
+    <name>cartune-euro.ru</name>
+    <company>cartune-euro.ru</company>
+    <url>https://cartune-euro.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="3224153376">АКПП 5HP19 для BMW</category>
+    </categories>
+    <offers>
+      <offer id="282896394216441321464799360857611743376" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 3 2000 E46 M54B30 306S3</model>
+        <description>Контрактная АКПП 5HP19 для BMW 3 E46 с пробегом 134952 км. Оригинальный номер 24001423932. В наличии в Москве.</description>
+        <sales_notes>Пробег 134952 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2000</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">1423932, 24001423933</param>
+        <param name="Пробег">134952 км</param>
+      </offer>
+      <offer id="167964190149186704927242882815659510167" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 3 2000 E46 M54B30 306S3</model>
+        <description>АКПП 5HP19 от BMW 3 2000 года. Пробег 134952 км. Есть аукционный лист. Доставка по РФ.</description>
+        <sales_notes>Пробег 134952 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2000</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">1423932, 24001423933</param>
+        <param name="Пробег">134952 км</param>
+      </offer>
+      <offer id="250022558480501882726944359878936553561" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 3 2000 E46 M54B30 306S3</model>
+        <description>Контрактная АКПП 5HP19 для BMW 3 E46. Двигатель M54B30. Номер 24001423932. Гарантия.</description>
+        <sales_notes>Пробег 134952 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2000</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">1423932, 24001423933</param>
+        <param name="Пробег">134952 км</param>
+      </offer>
+      <offer id="205524097190389956982238659145338778303" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_633.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_634.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_635.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_636.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 3 2000 E46 M54B30 306S3</model>
+        <description>АКПП 5HP19 с пробегом 134952 км. Подходит на BMW 3 E46. В наличии. Звоните.</description>
+        <sales_notes>Пробег 134952 км, аукционный лист, доставка по РФ</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E46</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2000</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">1423932, 24001423933</param>
+        <param name="Пробег">134952 км</param>
+      </offer>
+      <offer id="310469502211098998565574620557825742815" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 c доставкой</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_605.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_606.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_607.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_608.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 5 2001 E39 Touring M54B30</model>
+        <description>Контрактная АКПП 5HP19 для BMW 5 серии E39 Touring 2001 года с двигателем M54B30. Оригинальный пробег 147608 км, аукционный лист из Японии. Номер 24001423932.</description>
+        <sales_notes>Оригинальный пробег 147608 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E39 Touring</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2001</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">24001423933, 1423932</param>
+        <param name="Пробег">147608 км</param>
+      </offer>
+      <offer id="199306826250265095399011290891936916024" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 с гарантией</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_605.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_606.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_607.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_608.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 5 2001 E39 Touring M54B30</model>
+        <description>Б/у АКПП 5HP19 от BMW 5 E39 Touring 2001 г.в. Двигатель M54B30. Пробег 147608 км. В наличии в Москве. Гарантия.</description>
+        <sales_notes>Оригинальный пробег 147608 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E39 Touring</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2001</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">24001423933, 1423932</param>
+        <param name="Пробег">147608 км</param>
+      </offer>
+      <offer id="97195335062970979284174698804557302472" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 заказать</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_605.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_606.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_607.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_608.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 5 2001 E39 Touring M54B30</model>
+        <description>Контрактная коробка передач 5HP19 для BMW 5 E39 Touring. Модель M54B30. Пробег 147608 км. Есть аукционный лист.</description>
+        <sales_notes>Оригинальный пробег 147608 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E39 Touring</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2001</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">24001423933, 1423932</param>
+        <param name="Пробег">147608 км</param>
+      </offer>
+      <offer id="109018631074114208341711663110649643928" available="true" type="vendor.model">
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 купить</name>
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <price>71999.00</price>
+        <oldprice>79198.90</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>3224153376</categoryId>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_605.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_606.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_607.jpg</picture>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_608.jpg</picture>
+        <typePrefix>АКПП</typePrefix>
+        <vendor>BMW</vendor>
+        <model>5HP19 5 2001 E39 Touring M54B30</model>
+        <description>АКПП 5HP19 с BMW 5 серии E39 Touring 2001 года. Двигатель M54B30. Оригинальный пробег 147608 км. Доставка по РФ.</description>
+        <sales_notes>Оригинальный пробег 147608 км, аукционный лист</sales_notes>
+        <custom_label_0>Контрактный</custom_label_0>
+        <custom_label_1>BMW</custom_label_1>
+        <custom_label_2>АКПП 5HP19</custom_label_2>
+        <custom_label_3>Б/У</custom_label_3>
+        <param name="Кузов">E39 Touring</param>
+        <param name="Двигатель">M54B30 306S3</param>
+        <param name="Год">2001</param>
+        <param name="Номер по производителю">24001423932</param>
+        <param name="Кросс-номера">24001423933, 1423932</param>
+        <param name="Пробег">147608 км</param>
+      </offer>
+    </offers>
+    <collections>
+      <collection id="3224153376">
+        <url>https://cartune-euro.ru/bmw/vse-modeli/akpp-5hp19/</url>
+        <name>АКПП 5HP19 для BMW</name>
+        <description>Автоматическая коробка передач 5HP19 для всех моделей BMW</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+      </collection>
+      <collection id="col_282896394216441321464799360857611743376">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 c доставкой</name>
+        <description>Контрактная АКПП 5HP19 для BMW 3 E46 с пробегом 134952 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+      </collection>
+      <collection id="col_167964190149186704927242882815659510167">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 с гарантией</name>
+        <description>АКПП 5HP19 от BMW 3 2000 года. Пробег 134952 км. Доставка по РФ.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+      </collection>
+      <collection id="col_250022558480501882726944359878936553561">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 заказать</name>
+        <description>Контрактная АКПП 5HP19 для BMW 3 E46. Двигатель M54B30. Номер 24001423932.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+      </collection>
+      <collection id="col_205524097190389956982238659145338778303">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0dc50e/</url>
+        <name>АКПП 5HP19 BMW 3 2000 E46 M54B30 306S3 купить</name>
+        <description>АКПП 5HP19 с пробегом 134952 км. Подходит на BMW 3 E46. В наличии. Звоните.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/45/0010_45_632.jpg</picture>
+      </collection>
+      <collection id="col_310469502211098998565574620557825742815">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 c доставкой</name>
+        <description>Контрактная АКПП 5HP19 для BMW 5 серии E39 Touring 2001 года с двигателем M54B30.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+      </collection>
+      <collection id="col_199306826250265095399011290891936916024">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 с гарантией</name>
+        <description>Б/у АКПП 5HP19 от BMW 5 E39 Touring 2001 г.в. Двигатель M54B30. Пробег 147608 км.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+      </collection>
+      <collection id="col_97195335062970979284174698804557302472">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 заказать</name>
+        <description>Контрактная коробка передач 5HP19 для BMW 5 E39 Touring. Модель M54B30.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+      </collection>
+      <collection id="col_109018631074114208341711663110649643928">
+        <url>https://cartune-euro.ru/autopart-product/0100000064afc496ce0db98d/</url>
+        <name>АКПП 5HP19 BMW 5 2001 E39 Touring M54B30 купить</name>
+        <description>АКПП 5HP19 с BMW 5 серии E39 Touring 2001 года. Двигатель M54B30.</description>
+        <picture>https://3fb394a7-cdc0-4e09-a75f-727196cc50fd.selcdn.net/pub/c2710/productphoto/0010/76/0010_76_604.jpg</picture>
+      </collection>
+    </collections>
+  </shop>
+</yml_catalog>
